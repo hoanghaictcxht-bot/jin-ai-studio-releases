@@ -1,6 +1,6 @@
 {
-  "tunnelUrl": "https://province-attempting-adam-towns.trycloudflare.com",
-  "lanUrl": "http://192.168.1.130:3002",
+  "tunnelUrl": "",
+  "lanUrl": "http://192.168.1.7:3002",
   "defaultToken": "",
-  "updatedAt": "2026-12-09T22:59:25.365Z"
+  "updatedAt": "2026-12-09T23:45:44.253Z"
 }
